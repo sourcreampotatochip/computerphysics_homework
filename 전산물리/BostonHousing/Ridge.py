@@ -54,7 +54,7 @@ X_test_s = (X_test - X_mean) / X_std
 
 
 # 3) OLS(Linear Regerssion) 학습/평가- 비표준화 공간
-reg = LinearRegression()
+reg = LinearRegression(tol=1e-15)
 reg.fit(X_train, y_train)
 y_pred = reg.predict(X_test)
 
